@@ -2,168 +2,209 @@
 
 export(create_database)
 export(create_path)
+export(design_map_server)
+export(design_map_ui)
 export(design_path_server)
 export(design_path_ui)
 export(prepare_moodle_data)
 export(select_activity_server)
 export(select_activity_ui)
-importFrom(DT,dataTableOutput)
-importFrom(DT,renderDataTable)
-importFrom(DiagrammeR,add_edge)
-importFrom(DiagrammeR,add_node)
-importFrom(DiagrammeR,create_graph)
-importFrom(DiagrammeR,renderGrViz)
-importFrom(DiagrammeR,render_graph)
-importFrom(DiagrammeR,to_igraph)
-importFrom(dplyr,all_of)
-importFrom(dplyr,anti_join)
-importFrom(dplyr,arrange)
-importFrom(dplyr,bind_rows)
-importFrom(dplyr,case_when)
-importFrom(dplyr,count)
-importFrom(dplyr,everything)
-importFrom(dplyr,filter)
-importFrom(dplyr,group_by)
-importFrom(dplyr,inner_join)
-importFrom(dplyr,lag)
-importFrom(dplyr,left_join)
-importFrom(dplyr,mutate)
-importFrom(dplyr,mutate_all)
-importFrom(dplyr,mutate_if)
-importFrom(dplyr,n)
-importFrom(dplyr,percent_rank)
-importFrom(dplyr,rename)
-importFrom(dplyr,sample_n)
-importFrom(dplyr,select)
-importFrom(dplyr,slice)
-importFrom(dplyr,slice_head)
-importFrom(dplyr,summarise)
-importFrom(dplyr,ungroup)
-importFrom(forcats,fct_reorder)
-importFrom(forcats,fct_rev)
+importFrom(DT,
+  dataTableOutput,
+  renderDataTable
+)
+importFrom(DiagrammeR,
+  add_edge,
+  add_node,
+  create_graph,
+  renderGrViz,
+  render_graph,
+  to_igraph
+)
+importFrom(dplyr,
+  all_of,
+  anti_join,
+  arrange,
+  bind_rows,
+  case_when,
+  count,
+  everything,
+  filter,
+  group_by,
+  inner_join,
+  lag,
+  left_join,
+  mutate,
+  mutate_all,
+  mutate_if,
+  n,
+  percent_rank,
+  rename,
+  sample_n,
+  select,
+  slice,
+  slice_head,
+  summarise,
+  ungroup
+)
+importFrom(forcats,
+  fct_reorder,
+  fct_rev
+)
 importFrom(furrr,future_map)
 importFrom(future,plan)
-importFrom(ggplot2,aes)
-importFrom(ggplot2,element_line)
-importFrom(ggplot2,element_text)
-importFrom(ggplot2,fill_alpha)
-importFrom(ggplot2,geom_bar)
-importFrom(ggplot2,geom_polygon)
-importFrom(ggplot2,geom_tile)
-importFrom(ggplot2,ggplot)
-importFrom(ggplot2,ggproto)
-importFrom(ggplot2,guides)
-importFrom(ggplot2,scale_color_manual)
-importFrom(ggplot2,scale_fill_gradient)
-importFrom(ggplot2,scale_fill_manual)
-importFrom(ggplot2,scale_linewidth)
-importFrom(ggplot2,theme)
-importFrom(ggplot2,theme_light)
-importFrom(ggplot2,theme_minimal)
-importFrom(ggplot2,ylim)
-importFrom(igraph,authority_score)
-importFrom(igraph,betweenness)
-importFrom(igraph,closeness)
-importFrom(igraph,constraint)
-importFrom(igraph,degree)
-importFrom(igraph,eigen_centrality)
-importFrom(igraph,harmonic_centrality)
-importFrom(igraph,hub_score)
-importFrom(igraph,layout_with_dh)
-importFrom(igraph,layout_with_drl)
-importFrom(igraph,layout_with_fr)
-importFrom(igraph,layout_with_graphopt)
-importFrom(igraph,layout_with_kk)
-importFrom(igraph,power_centrality)
-importFrom(igraph,strength)
-importFrom(igraph,vertex_attr)
-importFrom(lubridate,as_date)
-importFrom(lubridate,hour)
-importFrom(lubridate,week)
-importFrom(purrr,map)
-importFrom(purrr,map2_chr)
-importFrom(purrr,map_chr)
-importFrom(purrr,safely)
+importFrom(ggplot2,
+  aes,
+  element_line,
+  element_text,
+  fill_alpha,
+  geom_bar,
+  geom_polygon,
+  geom_tile,
+  ggplot,
+  ggproto,
+  guides,
+  scale_color_manual,
+  scale_fill_gradient,
+  scale_fill_manual,
+  scale_linewidth,
+  theme,
+  theme_light,
+  theme_minimal,
+  ylim
+)
+importFrom(htmlwidgets,onRender)
+importFrom(igraph,
+  authority_score,
+  betweenness,
+  closeness,
+  constraint,
+  degree,
+  eigen_centrality,
+  harmonic_centrality,
+  hub_score,
+  layout_with_dh,
+  layout_with_drl,
+  layout_with_fr,
+  layout_with_gem,
+  layout_with_graphopt,
+  layout_with_kk,
+  layout_with_lgl,
+  layout_with_mds,
+  layout_with_sugiyama,
+  power_centrality,
+  strength,
+  vertex_attr
+)
+importFrom(lubridate,
+  as_date,
+  hour,
+  week
+)
+importFrom(purrr,
+  map,
+  map2_chr,
+  map_chr,
+  safely
+)
 importFrom(readxl,read_excel)
-importFrom(rhandsontable,hot_col)
-importFrom(rhandsontable,hot_cols)
-importFrom(rhandsontable,hot_context_menu)
-importFrom(rhandsontable,hot_to_r)
-importFrom(rhandsontable,rHandsontableOutput)
-importFrom(rhandsontable,renderRHandsontable)
-importFrom(rhandsontable,rhandsontable)
-importFrom(rvest,html_attr)
-importFrom(rvest,html_elements)
-importFrom(rvest,html_nodes)
-importFrom(rvest,html_table)
-importFrom(rvest,html_text2)
-importFrom(rvest,read_html)
-importFrom(shiny,HTML)
-importFrom(shiny,NS)
-importFrom(shiny,actionButton)
-importFrom(shiny,column)
-importFrom(shiny,div)
-importFrom(shiny,downloadButton)
-importFrom(shiny,downloadHandler)
-importFrom(shiny,eventReactive)
-importFrom(shiny,fileInput)
-importFrom(shiny,fluidPage)
-importFrom(shiny,fluidRow)
-importFrom(shiny,h2)
-importFrom(shiny,icon)
-importFrom(shiny,incProgress)
-importFrom(shiny,modalButton)
-importFrom(shiny,modalDialog)
-importFrom(shiny,moduleServer)
-importFrom(shiny,numericInput)
-importFrom(shiny,observe)
-importFrom(shiny,observeEvent)
-importFrom(shiny,plotOutput)
-importFrom(shiny,reactive)
-importFrom(shiny,reactiveValues)
-importFrom(shiny,removeModal)
-importFrom(shiny,renderPlot)
-importFrom(shiny,renderUI)
-importFrom(shiny,req)
-importFrom(shiny,selectInput)
-importFrom(shiny,selectizeInput)
-importFrom(shiny,showModal)
-importFrom(shiny,sliderInput)
-importFrom(shiny,span)
-importFrom(shiny,tabPanel)
-importFrom(shiny,tagList)
-importFrom(shiny,textAreaInput)
-importFrom(shiny,textInput)
-importFrom(shiny,uiOutput)
-importFrom(shiny,updateSelectInput)
-importFrom(shiny,withProgress)
-importFrom(shinyWidgets,airDatepickerInput)
-importFrom(shinyWidgets,animateOptions)
-importFrom(shinyWidgets,checkboxGroupButtons)
-importFrom(shinyWidgets,colorPickr)
-importFrom(shinyWidgets,dropdown)
-importFrom(shinyWidgets,pickerInput)
-importFrom(shinyWidgets,progressBar)
-importFrom(shinyWidgets,radioGroupButtons)
-importFrom(shinyWidgets,sliderTextInput)
-importFrom(shinyWidgets,virtualSelectInput)
+importFrom(rhandsontable,
+  hot_col,
+  hot_cols,
+  hot_context_menu,
+  hot_to_r,
+  rHandsontableOutput,
+  renderRHandsontable,
+  rhandsontable
+)
+importFrom(rvest,
+  html_attr,
+  html_elements,
+  html_nodes,
+  html_table,
+  html_text2,
+  read_html
+)
+importFrom(shiny,
+  HTML,
+  NS,
+  actionButton,
+  column,
+  div,
+  downloadButton,
+  downloadHandler,
+  eventReactive,
+  fileInput,
+  fluidPage,
+  fluidRow,
+  h2,
+  icon,
+  incProgress,
+  modalButton,
+  modalDialog,
+  moduleServer,
+  numericInput,
+  observe,
+  observeEvent,
+  plotOutput,
+  reactive,
+  reactiveValues,
+  removeModal,
+  renderPlot,
+  renderUI,
+  req,
+  selectInput,
+  selectizeInput,
+  showModal,
+  sliderInput,
+  span,
+  tabPanel,
+  tagList,
+  textAreaInput,
+  textInput,
+  uiOutput,
+  updateSelectInput,
+  withMathJax,
+  withProgress
+)
+importFrom(shinyWidgets,
+  airDatepickerInput,
+  animateOptions,
+  checkboxGroupButtons,
+  colorPickr,
+  dropdown,
+  pickerInput,
+  progressBar,
+  radioGroupButtons,
+  sliderTextInput,
+  virtualSelectInput
+)
 importFrom(shinyalert,shinyalert)
-importFrom(shinydashboard,tabBox)
-importFrom(shinydashboard,valueBox)
-importFrom(stringr,str_detect)
-importFrom(stringr,str_extract_all)
-importFrom(stringr,str_remove_all)
-importFrom(stringr,str_replace_all)
-importFrom(stringr,str_split)
-importFrom(stringr,str_to_lower)
-importFrom(stringr,str_to_title)
-importFrom(tibble,rowid_to_column)
-importFrom(tibble,tibble)
-importFrom(tibble,tribble)
-importFrom(tidyr,complete)
-importFrom(tidyr,nest)
-importFrom(tidyr,pivot_longer)
-importFrom(tidyr,replace_na)
-importFrom(tidyr,separate)
-importFrom(tidyr,unnest)
+importFrom(shinydashboard,
+  tabBox,
+  valueBox
+)
+importFrom(stringr,
+  fixed,
+  str_detect,
+  str_extract_all,
+  str_remove_all,
+  str_replace_all,
+  str_split,
+  str_to_lower,
+  str_to_title
+)
+importFrom(tibble,
+  rowid_to_column,
+  tibble,
+  tribble
+)
+importFrom(tidyr,
+  complete,
+  nest,
+  pivot_longer,
+  replace_na,
+  separate,
+  unnest
+)
 importFrom(writexl,write_xlsx)

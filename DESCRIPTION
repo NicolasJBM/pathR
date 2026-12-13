@@ -13,7 +13,6 @@ Encoding: UTF-8
 License: GPL-3 | file LICENSE
 Depends: R (>= 3.6)
 Roxygen: list(markdown = TRUE)
-RoxygenNote: 7.3.3
 Imports:
     shiny,
     shinydashboard,
@@ -35,4 +34,6 @@ Imports:
     DT,
     rvest,
     furrr,
-    future
+    future,
+    htmlwidgets
+Config/roxygen2/version: 8.1.2
