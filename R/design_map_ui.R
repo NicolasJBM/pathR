@@ -39,6 +39,11 @@ design_map_ui <- function(id){
         shiny::numericInput(ns("defnodecoeff"), "Node coefficient", value = 1),
         shiny::numericInput(ns("deffontcoeff"), "Font coefficient", value = 1),
         shiny::numericInput(ns("defedgecoeff"), "Edge coefficient", value = 1),
+        shiny::selectInput(
+          ns("slctinmap"), "In map?",
+          choices = c("Yes","No"), selected = "Yes",
+          width = "100%"
+        ),
         shiny::tags$hr(),
         shiny::actionButton(
           ns("savemap"), "Save", icon = shiny::icon("floppy-disk"),

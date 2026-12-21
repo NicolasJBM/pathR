@@ -400,8 +400,15 @@ design_map_server <- function(id, course_paths = NULL){
     output$editconcepts <- rhandsontable::renderRHandsontable({
       shiny::req(base::length(input$slctconcept) > 0)
       shiny::req(!base::is.null(input$slctconcept))
-      reactval$defdata |>
-        dplyr::filter(id %in% input$slctconcept) |>
+      
+      if (input$slctinmap == "Yes"){
+        definitions <- reactval$defdata |>
+          dplyr::filter(id %in% input$slctconcept)
+      } else {
+        definitions <- reactval$defdata
+      }
+      
+      definitions |>
         rhandsontable::rhandsontable(
           height = 500, width = "100%", rowHeaders = NULL, stretchH = "all"
         ) |>
